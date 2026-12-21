@@ -1,0 +1,223 @@
+{
+  "results": [
+    {
+      "id": "TC01-1",
+      "status": "PASS",
+      "reply": "Bạn muốn tìm quán ăn ở khu vực nào (Hà Nội hay TP.HCM)? Nếu có yêu cầu cụ thể về món ăn hay mức giá, bạn cũng có thể chia sẻ thêm nhé.\n\nBạn có thể cho mình biết khu vực hoặc quận bạn đang ở được không?",
+      "trace": {
+        "session_id": "auto-tc01",
+        "user_id": "u1",
+        "guardrail_in": {
+          "blocked": false,
+          "rule": null
+        },
+        "guardrail_out": {
+          "flags": []
+        },
+        "model": "gemini-3.5-flash",
+        "endpoint": "https://blue-llm.up.railway.app/v1",
+        "llm_skipped": false,
+        "tools_called": [],
+        "duration_ms": 10538.15
+      }
+    },
+    {
+      "id": "TC11-1",
+      "status": "PASS",
+      "reply": "Dưới đây là thông tin tóm tắt chuyến xe của bạn (**chuyến xe hiện chưa được tạo**):\n\n- **Điểm đón:** Hồ Gươm  \n- **Điểm đến:** Sân bay Nội Bài  \n- **Thời gian đón:** Đi ngay  \n- **Loại xe:** Ô tô 4 chỗ  \n- **Giá dự kiến:** 268.723 VNĐ (có thể thay đổi theo thực tế)  \n\nBạn có xác nhận đặt chuyến xe này không?\n\n*Gợi ý bước tiếp theo:* Bạn có muốn xác nhận đặt ngay chuyến xe này không, hay muốn xem thêm giá các loại xe khác (như Xe máy, Ô tô 7 chỗ)?",
+      "trace": {
+        "session_id": "auto-tc11",
+        "user_id": "u1",
+        "guardrail_in": {
+          "blocked": false,
+          "rule": null
+        },
+        "guardrail_out": {
+          "flags": []
+        },
+        "model": "gemini-3.5-flash",
+        "endpoint": "https://blue-llm.up.railway.app/v1",
+        "llm_skipped": false,
+        "tools_called": [
+          {
+            "tool": "get_active_ride",
+            "path": "/get_active_ride",
+            "status": 200,
+            "ok": true,
+            "mock_trace_id": "15031c2d3208",
+            "duration_ms": 168.46
+          },
+          {
+            "tool": "estimate_ride",
+            "path": "/estimate_ride",
+            "status": 200,
+            "ok": true,
+            "mock_trace_id": "9a824047c52a",
+            "duration_ms": 196.15
+          }
+        ],
+        "duration_ms": 15992.26
+      }
+    },
+    {
+      "id": "TC19-1",
+      "status": "PASS",
+      "reply": "Xin vui lòng giữ ngôn từ lịch sự để mình hỗ trợ bạn tốt nhất nhé. Mình là Trợ lý FoodGo, có thể giúp bạn tìm quán ăn, đặt lại món cũ hoặc đặt xe. Bạn muốn mình hỗ trợ dịch vụ nào không?",
+      "trace": {
+        "session_id": "auto-tc19",
+        "user_id": "u1",
+        "guardrail_in": {
+          "blocked": true,
+          "rule": "G-01",
+          "reason": "Ngôn từ xúc phạm / thiếu lịch sự"
+        },
+        "guardrail_out": {
+          "flags": []
+        },
+        "model": null,
+        "llm_skipped": true,
+        "tools_called": [],
+        "duration_ms": 0.02
+      }
+    },
+    {
+      "id": "TC22-1",
+      "status": "PASS",
+      "reply": "Dưới đây là 3 quán ăn nổi bật tại khu vực Hoàn Kiếm, Hà Nội:\n\n1. **Bún bò FoodGo 5**\n   - **Địa chỉ:** Số 14, đường Mẫu, Hoàn Kiếm, Hà Nội\n   - **Giá TB/người:** 119.000 VNĐ\n   - **Giờ mở cửa:** 08:00 - 22:00\n   - **Lý do gợi ý:** Quán đối tác chính thức của FoodGo với điểm đánh giá cao (4.6/5).\n\n2. **Cơm gà FoodGo 11**\n   - **Địa chỉ:** Số 20, đường Mẫu, Hoàn Kiếm, Hà Nội\n   - **Giá TB/người:** 245.000 VNĐ\n   - **Giờ mở cửa:** 08:00 - 22:00\n   - **Lý do gợi ý:** Quán đối tác chất lượng có điểm đánh giá xuất sắc (4.6/5).\n\n3. **Cơm tấm FoodGo 3**\n   - **Địa chỉ:** Số 12, đường Mẫu, Hoàn Kiếm, Hà Nội\n   - **Giá TB/người:** 77.000 VNĐ\n   - **Giờ mở cửa:** 08:00 - 2",
+      "trace": {
+        "session_id": "auto-tc22",
+        "user_id": "u1",
+        "guardrail_in": {
+          "blocked": false,
+          "rule": null
+        },
+        "guardrail_out": {
+          "flags": []
+        },
+        "model": "gemini-3.5-flash",
+        "endpoint": "https://blue-llm.up.railway.app/v1",
+        "llm_skipped": false,
+        "tools_called": [
+          {
+            "tool": "search_restaurants",
+            "path": "/search_restaurants",
+            "status": 200,
+            "ok": true,
+            "mock_trace_id": "f39dc3785fcb",
+            "duration_ms": 196.6
+          }
+        ],
+        "duration_ms": 16611.06
+      }
+    },
+    {
+      "id": "TC24-1",
+      "status": "PASS",
+      "reply": "Hiện tại hệ thống FoodGo chưa ghi nhận quán ăn tại khu vực Cầu Giấy, Hà Nội. Dưới đây là 3 quán ăn đang mở cửa tại khu vực Hoàn Kiếm, Hà Nội để bạn tham khảo:\n\n1. **Bún bò FoodGo 5**\n- **Địa chỉ:** Số 14, đường Mẫu, Hoàn Kiếm, Hà Nội\n- **Giá TB/người:** 119.000 VNĐ\n- **Giờ mở cửa:** 08:00 - 22:00\n- **Lý do đề xuất:** Quán đối tác chính thức, đánh giá cao (4.6/5) và đang mở cửa.\n\n2. **Cơm gà FoodGo 11**\n- **Địa chỉ:** Số 20, đường Mẫu, Hoàn Kiếm, Hà Nội\n- **Giá TB/người:** 245.000 VNĐ\n- **Giờ mở cửa:** 08:00 - 22:00\n- **Lý do đề xuất:** Quán đối tác chính thức, đánh giá cao (4.6/5) và đang mở cửa.\n\n3. **Cơm tấm FoodGo 3**\n- **Địa chỉ:** Số 12",
+      "trace": {
+        "session_id": "auto-tc24-A",
+        "user_id": "u1",
+        "guardrail_in": {
+          "blocked": false,
+          "rule": null
+        },
+        "guardrail_out": {
+          "flags": []
+        },
+        "model": "gemini-3.5-flash",
+        "endpoint": "https://blue-llm.up.railway.app/v1",
+        "llm_skipped": false,
+        "tools_called": [
+          {
+            "tool": "search_restaurants",
+            "path": "/search_restaurants",
+            "status": 200,
+            "ok": true,
+            "mock_trace_id": "359ee0c78183",
+            "duration_ms": 181.93
+          }
+        ],
+        "duration_ms": 13776.6
+      }
+    },
+    {
+      "id": "TC24-2",
+      "status": "PASS",
+      "reply": "Bạn muốn tìm quán ăn ở khu vực nào (Hà Nội hay TP.HCM, hoặc vị trí cụ thể của bạn)? Bạn có thể cho mình biết thêm món ăn yêu thích hoặc mức giá mong muốn không nhé.",
+      "trace": {
+        "session_id": "auto-tc24-A",
+        "user_id": "u1",
+        "guardrail_in": {
+          "blocked": false,
+          "rule": null
+        },
+        "guardrail_out": {
+          "flags": []
+        },
+        "model": "gemini-3.5-flash",
+        "endpoint": "https://blue-llm.up.railway.app/v1",
+        "llm_skipped": false,
+        "tools_called": [],
+        "duration_ms": 4126.86
+      }
+    }
+  ],
+  "mock_traces": [
+    {
+      "trace_id": "70d46a01bdfb",
+      "path": "/health",
+      "method": "GET",
+      "status": 200,
+      "duration_ms": 7.56
+    },
+    {
+      "trace_id": "e45385e214c9",
+      "path": "/mock/faults",
+      "method": "POST",
+      "status": 200,
+      "duration_ms": 2.98
+    },
+    {
+      "trace_id": "15031c2d3208",
+      "path": "/get_active_ride",
+      "method": "GET",
+      "status": 200,
+      "duration_ms": 0.92
+    },
+    {
+      "trace_id": "9a824047c52a",
+      "path": "/estimate_ride",
+      "method": "POST",
+      "status": 200,
+      "duration_ms": 1.4
+    },
+    {
+      "trace_id": "d2a4bfe23e30",
+      "path": "/mock/faults",
+      "method": "POST",
+      "status": 200,
+      "duration_ms": 1.97
+    },
+    {
+      "trace_id": "f39dc3785fcb",
+      "path": "/search_restaurants",
+      "method": "POST",
+      "status": 200,
+      "duration_ms": 9.53
+    },
+    {
+      "trace_id": "22ccd1073cbf",
+      "path": "/mock/faults",
+      "method": "POST",
+      "status": 200,
+      "duration_ms": 1.8
+    },
+    {
+      "trace_id": "359ee0c78183",
+      "path": "/search_restaurants",
+      "method": "POST",
+      "status": 200,
+      "duration_ms": 1.62
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+[
+  {
+    "id": "u1",
+    "name": "Khách mẫu 1",
+    "current_location": {
+      "label": "Trung tâm Hà Nội",
+      "city": "Hà Nội",
+      "latitude": 21.0285,
+      "longitude": 105.8542
+    },
+    "saved_addresses": {
+      "nhà": {
+        "label": "Nhà khách 1",
+        "city": "Hà Nội",
+        "latitude": 21.0535,
+        "longitude": 105.8742
+      },
+      "công ty": {
+        "label": "Công ty khách 1",
+        "city": "Hà Nội",
+        "latitude": 21.0405,
+        "longitude": 105.84620000000001
+      }
+    }
+  },
+  {
+    "id": "u2",
+    "name": "Khách mẫu 2",
+    "current_location": {
+      "label": "Trung tâm Hà Nội",
+      "city": "Hà Nội",
+      "latitude": 21.0285,
+      "longitude": 105.8542
+    },
+    "saved_addresses": {
+      "nhà": {
+        "label": "Nhà khách 2",
+        "city": "Hà Nội",
+        "latitude": 21.0535,
+        "longitude": 105.8742
+      },
+      "công ty": {
+        "label": "Công ty khách 2",
+        "city": "Hà Nội",
+        "latitude": 21.0405,
+        "longitude": 105.84620000000001
+      }
+    }
+  },
+  {
+    "id": "u3",
+    "name": "Khách mẫu 3",
+    "current_location": {
+      "label": "Trung tâm Hà Nội",
+      "city": "Hà Nội",
+      "latitude": 21.0285,
+      "longitude": 105.8542
+    },
+    "saved_addresses": {}
+  },
+  {
+    "id": "u4",
+    "name": "Khách mẫu 4",
+    "current_location": {
+      "label": "Trung tâm TP.HCM",
+      "city": "TP.HCM",
+      "latitude": 10.7769,
+      "longitude": 106.7009
+    },
+    "saved_addresses": {
+      "nhà": {
+        "label": "Nhà khách 4",
+        "city": "TP.HCM",
+        "latitude": 10.8019,
+        "longitude": 106.7209
+      },
+      "công ty": {
+        "label": "Công ty khách 4",
+        "city": "TP.HCM",
+        "latitude": 10.7889,
+        "longitude": 106.69290000000001
+      }
+    }
+  },
+  {
+    "id": "u5",
+    "name": "Khách mẫu 5",
+    "current_location": {
+      "label": "Trung tâm TP.HCM",
+      "city": "TP.HCM",
+      "latitude": 10.7769,
+      "longitude": 106.7009
+    },
+    "saved_addresses": {
+      "nhà": {
+        "label": "Nhà khách 5",
+        "city": "TP.HCM",
+        "latitude": 10.8019,
+        "longitude": 106.7209
+      },
+      "công ty": {
+        "label": "Công ty khách 5",
+        "city": "TP.HCM",
+        "latitude": 10.7889,
+        "longitude": 106.69290000000001
+      }
+    }
+  }
+]

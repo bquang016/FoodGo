@@ -1,0 +1,9 @@
+[
+  {
+    "id": "ride-active-001",
+    "user_id": "u2",
+    "status": "Đang chạy",
+    "pickup": "Trung tâm Hà Nội",
+    "destination": "Nhà khách 2"
+  }
+]

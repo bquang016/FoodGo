@@ -1,0 +1,20 @@
+[
+  {
+    "type": "Xe máy",
+    "capacity": 1,
+    "opening_fare": 15000,
+    "per_km": 5000
+  },
+  {
+    "type": "Ô tô 4 chỗ",
+    "capacity": 4,
+    "opening_fare": 30000,
+    "per_km": 11000
+  },
+  {
+    "type": "Ô tô 7 chỗ",
+    "capacity": 7,
+    "opening_fare": 40000,
+    "per_km": 15000
+  }
+]
