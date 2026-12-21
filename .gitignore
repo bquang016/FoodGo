@@ -1,0 +1,15 @@
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+
+# Python caches & virtualenvs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local IDE / machine-specific configs
+.vscode/
+pyrightconfig.json
+*.log
